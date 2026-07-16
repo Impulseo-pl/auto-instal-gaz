@@ -13,9 +13,9 @@
   --ink-soft:#1f242c;       /* nagłówki drugorzędne */
   --muted:#8b9099;          /* tekst poboczny */
   --line:rgba(20,23,28,.12);/* hairline */
-  --accent:#c8a04a;         /* stonowany petrol-slate — jedyny akcent */
-  --accent-d:#9a7a31;
-  --accent-soft:rgba(200,160,74,.10);
+  --accent:#1E5FA8;         /* niebieski akcent — jedyny akcent */
+  --accent-d:#164A85;
+  --accent-soft:rgba(30,95,168,.10);
   --dark:#14171c;           /* sekcje ciemne (stopka/CTA) */
 
   /* ODSTĘPY — skala 4/8 */
@@ -440,9 +440,9 @@ section{padding-block:clamp(64px,8vw,128px)}
    FAZA 3 - OSOBNY UKŁAD AUTO (detailing/powłoki). Wszystko poniżej doklejane na wierzch.
    ============================================================ */
 
-/* --- Brass = ciemny tekst dla kontrastu (mosiądz #c8a04a + biel = za słaby kontrast) --- */
-.btn-accent{color:#14171c}
-.btn-accent:hover{color:#14171c}
+/* --- Niebieski akcent #1E5FA8 = biały tekst dla kontrastu (~6.4:1) --- */
+.btn-accent{color:#fff}
+.btn-accent:hover{color:#fff}
 
 /* === HERO AUTO: pełnoekranowe ciemne kino, blok dolny-lewy, Ken Burns, kontrast gwarantowany === */
 .hero-auto{position:relative;height:100vh;height:100svh;min-height:560px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate;background:#0a0c0f}
@@ -588,4 +588,4 @@ section{padding-block:clamp(64px,8vw,128px)}
 }
 
 /* === auto-paleta ze zdjęć klienta (dopasowanie do estetyki socials) === */
-:root{--accent:#9C5F26;--accent-d:#774618;--accent-soft:rgba(156,95,38,0.10);--paper:#F9F9F8;--paper-2:#EFEEED;--paper-3:#E8E7E5;}
+:root{--accent:#1E5FA8;--accent-d:#164A85;--accent-soft:rgba(30,95,168,0.10);--paper:#F9F9F8;--paper-2:#EFEEED;--paper-3:#E8E7E5;}
